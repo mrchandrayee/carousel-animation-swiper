@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+}
+
+.title-bar {
+  width: 100%;
+  min-height: 82px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #17151a;
+  padding: 12px 18px;
+}
+
+.title-bar h1 {
+  margin: 0;
+  color: #ffdf4d;
+  font-size: clamp(25px, 4vw, 43px);
+  line-height: 1.15;
+  font-weight: 800;
+  text-align: center;
+  text-shadow: 0 0 3px #ffdf4d, 0 0 9px rgba(255, 223, 77, .35);
+}
+
+.carousel-section {
+  width: 100%;
+  min-height: 255px;
+  padding: 44px 24px 60px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.caseSwiper {
+  width: min(100%, 1160px);
+  margin: 0 auto;
+  padding: 0 0 42px;
+  overflow: visible;
+}
+
+.swiper-wrapper {
+  align-items: stretch;
+}
+
+.swiper-slide {
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.slide-card {
+  width: 100%;
+  min-height: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background: #07366c;
+  color: #ffffff;
+  box-shadow: 0 5px 12px rgba(0, 34, 80, .12);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.swiper-slide-active .slide-card {
+  box-shadow: 0 7px 18px rgba(0, 34, 80, .18);
+}
+
+.slide-card span {
+  font-size: clamp(16px, 2.2vw, 23px);
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+}
+
+.swiper-pagination {
+  bottom: 5px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+.swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  margin: 0 4px !important;
+  background: #f4a08f;
+  opacity: 1;
+  transition: transform .25s ease, background-color .25s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background: #f04400;
+  transform: scale(1.12);
+}
+
+@media (max-width: 600px) {
+  .title-bar {
+    min-height: 70px;
+  }
+
+  .carousel-section {
+    padding: 34px 14px 48px;
+  }
+
+  .caseSwiper {
+    padding-bottom: 35px;
+  }
+
+  .slide-card {
+    min-height: 92px;
+    border-radius: 9px;
+  }
+
+  .slide-card span {
+    font-size: 15px;
+    letter-spacing: .8px;
+  }
+
+  .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    margin: 0 3px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide-card,
+  .swiper-pagination-bullet {
+    transition: none;
+  }
+}
